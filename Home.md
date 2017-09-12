@@ -1,4 +1,6 @@
-**NEOMON** (**Data-Driven Documents** or **D3.js**) is a JavaScript library for visualizing data using web standards. D3 helps you bring data to life using SVG, Canvas and HTML. D3 combines powerful visualization and interaction techniques with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers and the freedom to design the right visual interface for your data.    
+**NEOMON** (**Neonate Monitor**) is an ESP8266 and MAX30100 powered open source wearable-ready device. Its primary usage is to monitor newborn vital signs namely Heartbeat (BPM), SpO2 (Blood Oxygen Saturation) and also Body Temperature (°C/°F). These vital signs are the first line in pneumonia diagnosis and treatment in newborn babies.
+
+Being an open source project, NEOMON is designed to be easy reproduce-able by anyone interested. Use cases are primarily targeted to poor, hard-to-reach communities and by low-skilled care providers. i.e Conflict Zone, War-torn countries.
 
 ## Resources
 
