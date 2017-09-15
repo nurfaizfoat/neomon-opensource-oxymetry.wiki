@@ -22,18 +22,9 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 
 
 
-### Translations (Unofficial)
+### Casing/Enclosure
 
-* [한국어](/zziuni/d3/wiki)
-* [日本語](/d3/d3/wiki/JP-Home)
-* [中文手册](API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
-* [中文手册v4](https://github.com/xswei/d3js_doc)
-* [简体中文](CN-Home)
-* [繁體中文](TW-Home)
-* [Русский](API-Reference-\(русскоязычная-версия\))
-* [Türkçe](/ahmetkurnaz/d3/wiki)
-* [Indonesian](/widiantonugroho/d3/wiki)
-* [Português](/jeanbauer/d3/wiki)
+* [Work in Progress](/zziuni/d3/wiki)
 
 ## Installing
 
