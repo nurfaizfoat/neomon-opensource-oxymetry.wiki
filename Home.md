@@ -11,7 +11,7 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 * [Display - ST7920 Graphic LCD](http://www.lcd-module.de/eng/pdf/zubehoer/st7920_chinese.pdf)
 * [LiPo Charger Board TP4056](https://www.aliexpress.com/item/5-pcs-Micro-USB-1A-Lithium-Battery-Charging-Board-Charger-Module-With-Protection/32402345380.html?spm=a2g0s.9042311.0.0.XWdevW)
 * [DC Step Up Board 3V - 5V](https://www.aliexpress.com/item/DC-DC-Boost-Module-Booster-Circuit-Board-3V-to-5V-1A-Highest-Efficiency-96/32260769487.html?spm=a2g0s.9042311.0.0.XWdevW)
-* [Wiring Schematics](Tutorials)
+* [Wiring Schematics](https://github.com/nurfaizfoat/neomon-opensource-oxymetry/wiki/Wiring-Schematics)
 
 ### Software
 * [Main Sketch Files](Tutorials)
