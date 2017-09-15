@@ -10,6 +10,7 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 * [Button - Push-pull](/d3/d3/blob/master/CHANGES.md)
 * [Display - ST7920 Graphic LCD](http://bl.ocks.org/mbostock)
 * [Battery Board - 3.7v LiPo](Tutorials)
+* [Wiring Schematics](Tutorials)
 
 ### Software
 * [Main Sketch Files](Tutorials)
