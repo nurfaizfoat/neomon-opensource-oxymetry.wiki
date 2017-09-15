@@ -21,14 +21,14 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 * [IR Sensor Library - MAX30100 by OXullo Intersecans](https://github.com/oxullo/Arduino-MAX30100)
 
 ### Bill of Materials (BOM)
-ESP8266 Wemos D1 Mini - USD$4.00__
-ST7920 GLCD Display - USD$5.00__
-Logic Shifter - USD$0.40__
-MAXIM MAX30100 IR Sensor - USD$7.00__
-1200mAh LiPo Battery - USD$7.00__
-SPDT Momentary Switch - USD$0.10__
-5V Step Up DC Booster 0 USD$1.00__
-USB LiPo Battery Charger USD$0.10__
+ESP8266 Wemos D1 Mini - USD$4.00  
+ST7920 GLCD Display - USD$5.00  
+Logic Shifter - USD$0.40  
+MAXIM MAX30100 IR Sensor - USD$7.00  
+1200mAh LiPo Battery - USD$7.00  
+SPDT Momentary Switch - USD$0.10  
+5V Step Up DC Booster 0 USD$1.00  
+USB LiPo Battery Charger USD$0.10  
 #### TOTAL USD$24.60 (MYR103.00)
 
 ### Casing/Enclosure
