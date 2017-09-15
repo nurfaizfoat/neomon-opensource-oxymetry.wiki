@@ -34,6 +34,3 @@ USB LiPo Battery Charger USD$0.10
 ### Casing/Enclosure
 
 * [Work in Progress]()
-
-## Installing
-
