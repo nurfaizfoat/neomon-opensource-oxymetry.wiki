@@ -4,20 +4,21 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 
 ## Resources
 ### Hardware
-* [Main Unit - Wemos D1 Mini](https://d3js.org/#introduction)
-* [IR Sensor - MAX30100](/d3/d3/blob/master/API.md)
-* [Temperature Sensor - 10k NPN Thermistor](/d3/d3/blob/master/CHANGES.md)
-* [Button - Push-pull](/d3/d3/blob/master/CHANGES.md)
-* [Display - ST7920 Graphic LCD](http://bl.ocks.org/mbostock)
-* [Battery Board - 3.7v LiPo](Tutorials)
+* [Main Unit - Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini)
+* [IR Sensor - MAX30100](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX30100.html)
+* [Temperature Sensor - 10k NPN Thermistor](http://www.lisha.ufsc.br/teaching/esl/exercises/tempcontrol.html)
+* [Button - Push-pull](https://en.wikipedia.org/wiki/Push-button)
+* [Display - ST7920 Graphic LCD](http://www.lcd-module.de/eng/pdf/zubehoer/st7920_chinese.pdf)
+* [LiPo Charger Board TP4056](https://www.aliexpress.com/item/5-pcs-Micro-USB-1A-Lithium-Battery-Charging-Board-Charger-Module-With-Protection/32402345380.html?spm=a2g0s.9042311.0.0.XWdevW)
+* [DC Step Up Board 3V - 5V](https://www.aliexpress.com/item/DC-DC-Boost-Module-Booster-Circuit-Board-3V-to-5V-1A-Highest-Efficiency-96/32260769487.html?spm=a2g0s.9042311.0.0.XWdevW)
 * [Wiring Schematics](Tutorials)
 
 ### Software
 * [Main Sketch Files](Tutorials)
-* [Display Library - u8g2lib by oliver](Tutorials)
-* [Epoch Time Library - NTPClient by Fabrice Weinberg](Tutorials)
-* [Main MCU Library - ESP8266 Esspresif](Tutorials)
-* [IR Sensor Library - MAX30100 by OXullo Intersecans](Tutorials)
+* [Display Library - u8g2lib by oliver](https://github.com/olikraus/u8g2)
+* [Epoch Time Library - NTPClient by Fabrice Weinberg](https://github.com/arduino-libraries/NTPClient)
+* [Main MCU Library - ESP8266 Esspresif](https://github.com/esp8266)
+* [IR Sensor Library - MAX30100 by OXullo Intersecans](https://github.com/oxullo/Arduino-MAX30100)
 
 
 
