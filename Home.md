@@ -3,19 +3,22 @@
 Being an open source project, NEOMON is designed to be easy reproduce-able by anyone interested. Use cases are primarily targeted for poor, hard-to-reach communities and by low-skilled care providers. i.e Conflict Zone, War-torn countries. Its Bill of Materials (BOM) are also has to be kept reasonable (MYR300 @ USD$75).
 
 ## Resources
+# Hardware
+* [Main Unit - Wemos D1 Mini](https://d3js.org/#introduction)
+* [IR Sensor - MAX30100](/d3/d3/blob/master/API.md)
+* [Temperature Sensor - 10k NPN Thermistor](/d3/d3/blob/master/CHANGES.md)
+* [Button - Push-pull](/d3/d3/blob/master/CHANGES.md)
+* [Display - ST7920 Graphic LCD](http://bl.ocks.org/mbostock)
+* [Battery Board - 3.7v LiPo](Tutorials)
 
-* [Introduction](https://d3js.org/#introduction)
-* [API Reference](/d3/d3/blob/master/API.md)
-* [Release Notes](/d3/d3/blob/master/CHANGES.md)
-* [Gallery](Gallery)
-* [Examples](http://bl.ocks.org/mbostock)
-* [Tutorials](Tutorials)
-* [Plugins](Plugins)
-* [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
-* [d3-js Google Group](http://groups.google.com/group/d3-js)
-* [d3-js Slack Channel](https://d3js.slack.com) ([Invite](https://d3-slackin.herokuapp.com/))
-* [d3-js Gitter Channel](https://gitter.im/d3/d3)
-* d3-js IRC Channel => #d3.js on irc.freenode.net
+# Software
+* [Main Sketch Files](Tutorials)
+* [Display Library - u8g2lib by oliver](Tutorials)
+* [Epoch Time Library - NTPClient by Fabrice Weinberg](Tutorials)
+* [Main MCU Library - ESP8266 Esspresif](Tutorials)
+* [IR Sensor Library - MAX30100 by OXullo Intersecans](Tutorials)
+
+
 
 ### Translations (Unofficial)
 
