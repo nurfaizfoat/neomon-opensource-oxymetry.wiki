@@ -3,7 +3,7 @@
 Being an open source project, NEOMON is designed to be easy reproduce-able by anyone interested. Use cases are primarily targeted for poor, hard-to-reach communities and by low-skilled care providers. i.e Conflict Zone, War-torn countries. Its Bill of Materials (BOM) are also has to be kept reasonable (MYR300 @ USD$75).
 
 ## Resources
-# Hardware
+### Hardware
 * [Main Unit - Wemos D1 Mini](https://d3js.org/#introduction)
 * [IR Sensor - MAX30100](/d3/d3/blob/master/API.md)
 * [Temperature Sensor - 10k NPN Thermistor](/d3/d3/blob/master/CHANGES.md)
@@ -11,7 +11,7 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 * [Display - ST7920 Graphic LCD](http://bl.ocks.org/mbostock)
 * [Battery Board - 3.7v LiPo](Tutorials)
 
-# Software
+### Software
 * [Main Sketch Files](Tutorials)
 * [Display Library - u8g2lib by oliver](Tutorials)
 * [Epoch Time Library - NTPClient by Fabrice Weinberg](Tutorials)
