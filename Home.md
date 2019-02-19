@@ -14,7 +14,7 @@ Being an open source project, NEOMON is designed to be easy reproduce-able by an
 * [Wiring Schematics](https://github.com/nurfaizfoat/neomon-opensource-oxymetry/wiki/Wiring-Schematics)
 
 ### Software
-* [Main Sketch Files](Tutorials)
+* [Main Sketch Files](https://github.com/nurfaizfoat/neomon-opensource-oxymetry/blob/master/Software/neomon_build.ino)
 * [Display Library - u8g2lib by oliver](https://github.com/olikraus/u8g2)
 * [Epoch Time Library - NTPClient by Fabrice Weinberg](https://github.com/arduino-libraries/NTPClient)
 * [Main MCU Library - ESP8266 Esspresif](https://github.com/esp8266)
